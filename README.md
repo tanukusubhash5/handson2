@@ -16,3 +16,8 @@ Open http://127.0.0.1:8000/docs.
 ```bash
 python -m pytest -q
 ```
+
+## In-memory behavior
+
+Devices and alerts are stored only in memory. Restarting the FastAPI
+server clears all registered devices and alerts.
